@@ -5,6 +5,9 @@ Host github.com-amdemu
      ControlMaster no
      IdentityFile ~/.ssh/id_ed25519-amdemu
      IdentitiesOnly yes
+Host github.com
+     ControlMaster no
+     IdentitiesOnly yes
 Host cao
      HostName crawl.akrasiac.org
      User joshua
