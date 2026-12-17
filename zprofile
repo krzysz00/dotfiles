@@ -21,6 +21,12 @@ if [[ -f "$HOME/.amd-llm-api-token" ]]; then
    export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
 fi
 
+if [[ -f "$HOME/.jira-api-token" ]]; then
+   export JIRA_BASE_URL="https://amd.atlassian.net/"
+   export JIRA_EMAIL="Krzysztof.Drewniak@amd.com"
+   export JIRA_API_TOKEN="$(cat "$HOME/.jira-api-token")"
+fi
+
 export EDITOR="emacsclient"
 export EMAIL="krzysdrewniak@gmail.com"
 
